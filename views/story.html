@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our story | Coffeeandstory</title>
+<meta name="description" content="How a reader with a corporate job came to open a cafe for reading.">
+<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main>
+<div class="on-pale">
+<header class="wrap site-header">
+  <a class="wordmark" href="/">{{> wordmark}}</a>
+  <nav aria-label="Main">
+    <a href="/story" aria-current="page">Our story</a>
+    <a href="/reserve">Reserve a seat</a>
+  </nav>
+</header>
+<section class="wrap story-intro">
+  <div class="story-title">
+    <h1>I opened a cafe without closing my laptop.</h1>
+    <p class="prose">Coffeeandstory began as a habit: a cup of coffee, an open book, and a corporate job waiting on the other side of both.</p>
+  </div>
+  <div class="picture">{{> art/two-tables.svg}}</div>
+</section>
+</div>
+
+<section class="wrap chapter">
+  <div class="chapter-text">
+    <div class="chapter-head">
+      <p class="chapter-number">Chapter one</p>
+      <h2>The day job</h2>
+    </div>
+    <div class="prose reading">
+      <p>I work in the corporate world: {{ owner.role | YOUR ROLE }} at {{ owner.company | YOUR COMPANY }}. My days are made of calls, decks and deadlines, and most of what I read at work has bullet points in it.</p>
+      <p>What kept me steady was smaller than any of that. It was a cup of coffee, and whatever book I was in the middle of.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap chapter">
+  <div class="chapter-text">
+    <div class="chapter-head">
+      <p class="chapter-number">Chapter two</p>
+      <h2>A cup and a book</h2>
+    </div>
+    <div class="prose reading">
+      <p>Some people read on trains and some read in bed. I read with coffee. In my head the two belong together: the first sip and the first line, then the page you finish long after the cup has gone cold.</p>
+      <p>The one I remember best is {{ owner.favouriteBook | BOOK TITLE }}. I read most of it at {{ owner.favouriteReadingPlace | PLACE }}, one coffee at a time.</p>
+    </div>
+  </div>
+  <div class="picture">{{> art/cup-and-book.svg}}</div>
+</section>
+
+<section class="wrap chapter">
+  <div class="chapter-text">
+    <div class="chapter-head">
+      <p class="chapter-number">Chapter three</p>
+      <h2>The cafe I kept looking for</h2>
+    </div>
+    <div class="prose reading">
+      <p>I went looking for somewhere to do this properly. Cafes had the coffee. Libraries had the books and the quiet. I wanted one room that had both, and that was happy for me to stay.</p>
+      <p>So I started drawing it: a chair with good light, a shelf within reach, and nobody waiting for the table.</p>
+    </div>
+  </div>
+  <div class="sketch">{{> art/sketch.svg}}</div>
+</section>
+
+<section class="wrap chapter">
+  <div class="chapter-text">
+    <div class="chapter-head">
+      <p class="chapter-number">Chapter four</p>
+      <h2>Two jobs</h2>
+    </div>
+    <div class="prose reading">
+      <p>I did not hand in my notice and leap. I opened Coffeeandstory while I was still working in corporate.</p>
+      <p>Mornings went to the cafe, office hours went to the office, and evenings went back to the cafe. It was tiring, and I would not have swapped it. For the first time, the thing I did to get away from work was also work, and I still looked forward to it.</p>
+    </div>
+  </div>
+  <div class="day">
+    <figure>{{> art/before-work.svg}}<figcaption><strong>Before work</strong> <span>The cafe</span></figcaption></figure>
+    <figure>{{> art/office-hours.svg}}<figcaption><strong>Office hours</strong> <span>The job</span></figcaption></figure>
+    <figure>{{> art/after-work.svg}}<figcaption><strong>After work</strong> <span>The cafe again</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap chapter">
+  <div class="chapter-text">
+    <div class="chapter-head">
+      <p class="chapter-number">Chapter five</p>
+      <h2>The door opens</h2>
+      {{{ ownerPhoto }}}
+    </div>
+    <div class="prose reading">
+      <p>We opened in {{ cafe.opened | MONTH, YEAR }}. The room is the one from the sketch: coffee on the table, books on the shelf, and people reading.</p>
+      <p>If you have ever wanted one more chapter before the day starts asking for you, this place was made with you in mind. Come in, order something warm, and find your page.</p>
+      <p>{{ owner.name | OWNER NAME }}, owner and first regular</p>
+    </div>
+  </div>
+</section>
+
+<section class="on-blue">
+  <div class="wrap invite">
+    <h2>Come and read with us</h2>
+    <a class="button" href="/reserve">Reserve a seat</a>
+  </div>
+</section>
+</main>
+{{> footer}}
+</body>
+</html>

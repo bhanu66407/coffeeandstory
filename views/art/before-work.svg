@@ -1,0 +1,19 @@
+<svg viewBox="0 0 380 300" role="img" aria-label="Keys and a cup of coffee">
+<rect width="380" height="300" fill="#F5C24B"/>
+<g transform="translate(70 226) rotate(-14)" fill="none" stroke="#2B1912" stroke-width="13">
+<circle r="26"/>
+<path d="M 26 0 H 118 M 90 0 V 24 M 112 0 V 20"/>
+</g>
+<g transform="translate(270 112) rotate(35)">
+<circle cx="5" cy="8" r="74" fill="#D9A22B"/>
+<circle r="74" fill="#fff"/>
+<circle r="58" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.9"/>
+<rect x="38" y="-8" width="30" height="16" rx="7" fill="#fff"/>
+<circle cx="5" cy="3" r="50" fill="#CBD6EC"/>
+<circle r="48" fill="#fff"/>
+<circle r="40" fill="#5A3018"/>
+<g class="swirl">
+<path d="M -24 5 A 24 24 0 0 1 20 -13 M 15 3 A 16 16 0 0 1 -12 10" fill="none" stroke="#B9773F" stroke-width="5" stroke-linecap="round"/>
+</g>
+</g>
+</svg>

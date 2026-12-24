@@ -1,0 +1,14 @@
+{
+  "name": "coffeeandstory",
+  "version": "1.0.0",
+  "description": "Website and seat reservations for the Coffeeandstory cafe",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/index.js",
+    "bookings": "node --disable-warning=ExperimentalWarning bin/bookings.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}

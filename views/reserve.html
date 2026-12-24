@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reserve a seat | Coffeeandstory</title>
+<meta name="description" content="Pick your reading seat on the cafe floor plan.">
+<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/reserve.js"></script>
+</head>
+<body>
+<header class="wrap site-header">
+  <a class="wordmark" href="/">{{> wordmark}}</a>
+  <nav aria-label="Main">
+    <a href="/story">Our story</a>
+    <a href="/reserve" aria-current="page">Reserve a seat</a>
+  </nav>
+</header>
+<main class="wrap reserve">
+  <div class="stack">
+    <h1>Where will you read?</h1>
+    <p class="prose">Pick a seat on the plan. It stays yours until you close the book.</p>
+  </div>
+  <noscript><p class="notice">Choosing a seat online needs JavaScript. You can also reserve by phone: {{ cafe.phone | PHONE }}</p></noscript>
+  <div class="booking">
+    <div class="plan-side">
+      <div class="plan" id="plan">
+        {{> art/floor-plan.svg}}
+        {{{ seatButtons }}}
+      </div>
+      <ul class="legend">
+        <li><span class="dot dot--free"></span>Free</li>
+        <li><span class="dot dot--yours"></span>Yours</li>
+        <li><span class="dot dot--taken"></span>Taken</li>
+      </ul>
+    </div>
+    <div class="booking-side">
+      <form id="form" class="stack-md" novalidate>
+        <div role="group" aria-labelledby="day-label"><h2 id="day-label">Day</h2><div class="options" id="days"></div></div>
+        <div role="group" aria-labelledby="slot-label"><h2 id="slot-label">Arriving in the</h2><div class="options" id="slots"></div></div>
+        <div aria-live="polite"><h2>Seat</h2><p class="seat-name" id="seat-name">None picked yet</p><p class="prose" id="seat-note">Tap any free seat on the plan.</p></div>
+        <div><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="error"></div>
+        <div class="submit">
+          <p class="error" id="error" role="alert"></p>
+          <button type="submit" class="button button--blue" id="submit">Reserve this seat</button>
+          <button type="button" class="button button--plain" id="keep" hidden>Keep it as it was</button>
+        </div>
+      </form>
+      <div id="done" class="stack-md" hidden>
+        <div class="bookmark">
+          <h2 id="done-title" tabindex="-1"></h2>
+          <p class="prose"><span id="done-seat"></span><br><span id="done-when"></span></p>
+        </div>
+        <div class="actions">
+          <button type="button" class="button button--plain" id="change">Change reservation</button>
+          <button type="button" class="button button--plain" id="cancel">Cancel it</button>
+        </div>
+        <p class="error" id="done-error" role="alert"></p>
+      </div>
+    </div>
+  </div>
+</main>
+{{> footer}}
+</body>
+</html>

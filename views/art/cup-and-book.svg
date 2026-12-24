@@ -1,0 +1,53 @@
+<svg viewBox="0 0 1200 460" role="img" aria-label="An open book with a coffee ring on the page, a full cup and a pair of glasses, seen from above">
+<rect width="1200" height="460" fill="#F5C24B"/>
+<g transform="translate(580 232) rotate(-5)">
+<rect x="-260" y="-156" width="544" height="348" rx="4" fill="#D9A22B"/>
+<rect x="-272" y="-180" width="544" height="360" rx="4" fill="#2446A8"/>
+<path d="M 0 -168 C -78 -185 -182 -185 -260 -168 L -260 168 C -182 151 -78 151 0 168 Z" fill="#fff"/>
+<path d="M 0 -168 C 78 -185 182 -185 260 -168 L 260 168 C 182 151 78 151 0 168 Z" fill="#EEF2FA"/>
+<path d="M 0 -168 V 168" stroke="#B9C8E6" stroke-width="2.7"/>
+<rect x="-224" y="-128" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="-107" width="116" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="-86" width="182" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="-65" width="182" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="-44" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="-24" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="-3" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="18" width="182" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="39" width="116" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="60" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="81" width="116" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="101" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="-224" y="122" width="182" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="-128" width="103" height="15" fill="#2446A8"/>
+<rect x="36" y="-82" width="116" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="-61" width="116" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="-40" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="-19" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="1" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="22" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="43" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="64" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="85" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="106" width="187" height="5.4" fill="#8C9BBD"/>
+<rect x="36" y="126" width="187" height="5.4" fill="#8C9BBD"/>
+<circle cx="-109" cy="71" r="50" fill="none" stroke="#B9773F" stroke-opacity=".5" stroke-width="6" stroke-dasharray="252 17"/>
+</g>
+<g transform="translate(960 250) rotate(35)">
+<circle cx="9" cy="14" r="136" fill="#D9A22B"/>
+<circle r="136" fill="#fff"/>
+<circle r="106" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.5"/>
+<rect x="70" y="-15" width="55" height="30" rx="13" fill="#fff"/>
+<circle cx="9" cy="6" r="92" fill="#CBD6EC"/>
+<circle r="88" fill="#fff"/>
+<circle r="74" fill="#5A3018"/>
+<g class="swirl">
+<path d="M -44 9 A 45 45 0 0 1 37 -25 M 28 5 A 29 29 0 0 1 -21 18" fill="none" stroke="#B9773F" stroke-width="9" stroke-linecap="round"/>
+</g>
+</g>
+<g transform="translate(166 262) rotate(-24)" fill="none" stroke="#2B1912" stroke-width="10">
+<circle cx="-52" r="42"/>
+<circle cx="52" r="42"/>
+<path d="M -10 -6 q 10 -10 20 0 M -92 -10 L -108 -96 M 92 -10 L 108 -96" stroke-linecap="round"/>
+</g>
+</svg>
