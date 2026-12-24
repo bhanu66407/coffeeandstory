@@ -1,0 +1,34 @@
+{
+  "owner": {
+    "name": "",
+    "role": "",
+    "company": "",
+    "favouriteBook": "",
+    "favouriteReadingPlace": "",
+    "photo": ""
+  },
+  "cafe": {
+    "opened": "",
+    "street": "",
+    "city": "",
+    "postcode": "",
+    "phone": "",
+    "email": "",
+    "weekdayHours": "",
+    "weekendHours": ""
+  },
+  "prices": {
+    "espresso": "",
+    "cappuccino": "",
+    "filterPot": ""
+  },
+  "reservations": {
+    "timeZone": "",
+    "daysAhead": 6,
+    "slots": [
+      { "id": "morning", "label": "Morning", "bookUntil": "12:00" },
+      { "id": "afternoon", "label": "Afternoon", "bookUntil": "17:00" },
+      { "id": "evening", "label": "Evening", "bookUntil": "21:00" }
+    ]
+  }
+}

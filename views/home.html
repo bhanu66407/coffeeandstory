@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffeeandstory: a cafe for people who read</title>
+<meta name="description" content="Order a coffee, open a book, and stay for one more chapter.">
+<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="on-blue">
+<header class="wrap site-header">
+  <a class="wordmark" href="/">{{> wordmark}}</a>
+  <nav aria-label="Main">
+    <a href="/story">Our story</a>
+    <a href="/reserve">Reserve a seat</a>
+  </nav>
+</header>
+<section class="wrap hero">
+  <div class="hero-text">
+    <h1>Stay for one more chapter.</h1>
+    <p class="prose">Coffeeandstory is a cafe for people who read. Order a coffee, open a book, and keep the table until you reach a good place to stop.</p>
+    <div class="actions">
+      <a class="button" href="/reserve">Reserve a seat</a>
+      <a class="text-link" href="/story">Read our story</a>
+    </div>
+  </div>
+  <div class="hero-art">{{> art/hero.svg}}</div>
+</section>
+</div>
+
+<main>
+<section class="on-pale">
+  <div class="wrap section stack-lg">
+  <div class="stack">
+    <h2>Coffee, by length of read</h2>
+    <p class="prose">Tell us how much book you have left and we will pour to match.</p>
+  </div>
+  <ul class="coffees">
+    <li>
+      {{> art/espresso.svg}}
+      <h3>A short story</h3>
+      <p class="drink"><span>Espresso</span> {{ prices.espresso | PRICE }}</p>
+      <p class="prose">Two sips and a twist ending.</p>
+    </li>
+    <li>
+      {{> art/cappuccino.svg}}
+      <h3>A few chapters</h3>
+      <p class="drink"><span>Cappuccino</span> {{ prices.cappuccino | PRICE }}</p>
+      <p class="prose">Lasts until the plot thickens.</p>
+    </li>
+    <li>
+      {{> art/filter.svg}}
+      <h3>The whole novel</h3>
+      <p class="drink"><span>Pot of filter coffee</span> {{ prices.filterPot | PRICE }}</p>
+      <p class="prose">Keep the pot. You will want it by the epilogue.</p>
+    </li>
+  </ul>
+  </div>
+</section>
+
+<section class="wrap section rules">
+  <div class="stack rules-text">
+    <h2>The house rules are on the shelf</h2>
+    <p class="prose">Read them in any order. There are only five, and none of them asks you to hurry.</p>
+  </div>
+  <ul class="shelf">
+    <li class="spine spine--blue"><span>Bring your own book</span></li>
+    <li class="spine spine--yellow"><span>Or borrow one of ours</span></li>
+    <li class="spine spine--sky"><span>Talk softly</span></li>
+    <li class="spine spine--coffee"><span>Stay as long as you like</span></li>
+    <li class="spine spine--white"><span>No spoilers</span></li>
+  </ul>
+</section>
+
+<section class="on-coffee">
+  <div class="wrap section stack-lg">
+    <div class="picture">{{> art/two-tables.svg}}</div>
+    <div class="split">
+      <h2>Opened by a reader with a corporate job</h2>
+      <div class="stack">
+        <p class="prose">Our owner spent the working day at a laptop and the best part of the day with a coffee and a book. Coffeeandstory is what happened when the second habit needed a bigger table.</p>
+        <a class="text-link" href="/story">Read our story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-yellow">
+  <div class="wrap section visit">
+    <div class="stack-md">
+      <h2>Your place is marked</h2>
+      <a class="button button--coffee" href="/reserve">Reserve a seat</a>
+    </div>
+    <div class="details">
+      <div><h3>Find us</h3><p>{{ cafe.street | STREET ADDRESS }}<br>{{ cafe.city | CITY }} {{ cafe.postcode | POSTCODE }}</p></div>
+      <div><h3>Open</h3><p>Weekdays {{ cafe.weekdayHours | HOURS }}<br>Weekends {{ cafe.weekendHours | HOURS }}</p></div>
+      <div><h3>Say hello</h3><p>{{ cafe.phone | PHONE }}<br>{{ cafe.email | EMAIL }}</p></div>
+    </div>
+  </div>
+</section>
+</main>
+{{> footer}}
+</body>
+</html>

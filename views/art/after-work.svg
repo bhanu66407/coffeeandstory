@@ -1,0 +1,48 @@
+<svg viewBox="0 0 380 300" role="img" aria-label="A book and a coffee">
+<rect width="380" height="300" fill="#2446A8"/>
+<g transform="translate(170 135) rotate(-9)">
+<rect x="-115" y="-72" width="241" height="160" rx="4" fill="#1A3585"/>
+<rect x="-120" y="-83" width="241" height="166" rx="4" fill="#2B1912"/>
+<path d="M 0 -78 C -34 -85 -80 -85 -115 -78 L -115 78 C -80 70 -34 70 0 78 Z" fill="#fff"/>
+<path d="M 0 -78 C 34 -85 80 -85 115 -78 L 115 78 C 80 70 34 70 0 78 Z" fill="#EEF2FA"/>
+<path d="M 0 -78 V 78" stroke="#B9C8E6" stroke-width="1.2"/>
+<rect x="-99" y="-59" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="-49" width="80" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="-40" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="-30" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="-20" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="-11" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="-1" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="8" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="18" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="28" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="37" width="51" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="47" width="80" height="2.5" fill="#8C9BBD"/>
+<rect x="-99" y="56" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="-59" width="46" height="7" fill="#2446A8"/>
+<rect x="16" y="-38" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="-28" width="51" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="-19" width="51" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="-9" width="80" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="1" width="80" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="10" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="20" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="30" width="80" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="39" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="49" width="83" height="2.5" fill="#8C9BBD"/>
+<rect x="16" y="58" width="80" height="2.5" fill="#8C9BBD"/>
+<path d="M -3 -78 h 6 V 104 l -3 -6 l -3 6 Z" fill="#F5C24B"/>
+</g>
+<g transform="translate(302 222) rotate(35)">
+<circle cx="4" cy="6" r="56" fill="#1A3585"/>
+<circle r="56" fill="#B9C8E6"/>
+<circle r="43" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/>
+<rect x="29" y="-6" width="22" height="12" rx="5" fill="#fff"/>
+<circle cx="4" cy="3" r="38" fill="#93A6CF"/>
+<circle r="36" fill="#fff"/>
+<circle r="30" fill="#5A3018"/>
+<g class="swirl">
+<path d="M -18 4 A 18 18 0 0 1 15 -10 M 12 2 A 12 12 0 0 1 -9 7" fill="none" stroke="#B9773F" stroke-width="4" stroke-linecap="round"/>
+</g>
+</g>
+</svg>

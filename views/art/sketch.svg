@@ -1,0 +1,36 @@
+<svg viewBox="0 0 800 450" role="img" aria-label="A pencil sketch of a cafe floor plan: window seats, a long table, a coffee counter and a wall of books">
+<g transform="rotate(-1.5 400 225)">
+<rect x="14" y="16" width="786" height="440" fill="#B9C8E6"/>
+<rect x="4" y="4" width="786" height="440" fill="#fff"/>
+<g fill="none" stroke="#2446A8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 60 52 L 742 46 L 748 402 L 420 407 M 330 405 L 56 409 Z M 330 405 Q 334 330 418 322 L 420 407"/>
+<path d="M 110 48 v 14 h 210 v -14 M 380 48 v 14 h 170 v -14"/>
+<circle cx="150" cy="112" r="19"/>
+<circle cx="220" cy="112" r="19"/>
+<circle cx="290" cy="112" r="19"/>
+<circle cx="420" cy="112" r="19"/>
+<circle cx="500" cy="112" r="19"/>
+<path d="M 112 84 H 552 M 122 222 H 322 V 272 H 122 Z"/>
+<circle cx="155" cy="198" r="16"/>
+<circle cx="155" cy="297" r="16"/>
+<circle cx="222" cy="198" r="16"/>
+<circle cx="222" cy="297" r="16"/>
+<circle cx="290" cy="198" r="16"/>
+<circle cx="290" cy="297" r="16"/>
+<path d="M 640 48 V 210 H 744 M 470 384 H 730 M 470 384 V 404 M 500 384 V 403 M 530 384 V 403 M 560 384 V 403 M 590 384 V 403 M 620 384 V 403 M 650 384 V 403 M 680 384 V 403 M 710 384 V 403"/>
+<circle cx="560" cy="270" r="22"/>
+<path d="M 486 246 h 34 v 48 h -34 Z M 600 246 h 34 v 48 h -34 Z"/>
+</g>
+<g fill="#2B1912" font-style="italic" font-size="21">
+<text x="330" y="156">good light</text>
+<text x="652" y="135">coffee!</text>
+<text x="546" y="368">books, all of them</text>
+<text x="134" y="254">long table</text>
+</g>
+</g>
+<g transform="translate(742 330) rotate(-64)">
+<rect x="-90" y="-8" width="170" height="16" fill="#F5C24B"/>
+<path d="M -90 -8 L -116 0 L -90 8 Z" fill="#2B1912"/>
+<rect x="80" y="-8" width="16" height="16" fill="#B9773F"/>
+</g>
+</svg>

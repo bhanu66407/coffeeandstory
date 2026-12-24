@@ -1,0 +1,48 @@
+<svg viewBox="0 0 760 720" role="img" aria-label="An open book and a cup of coffee on a blue table, seen from above">
+<g transform="translate(370 310) rotate(-11)">
+<rect x="-310" y="-200" width="650" height="445" rx="4" fill="#1A3585"/>
+<rect x="-325" y="-230" width="650" height="460" rx="4" fill="#2B1912"/>
+<path d="M 0 -215 C -93 -236 -217 -236 -310 -215 L -310 215 C -217 194 -93 194 0 215 Z" fill="#fff"/>
+<path d="M 0 -215 C 93 -236 217 -236 310 -215 L 310 215 C 217 194 93 194 0 215 Z" fill="#EEF2FA"/>
+<path d="M 0 -215 V 215" stroke="#B9C8E6" stroke-width="3.4"/>
+<rect x="-267" y="-163" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="-137" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="-110" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="-83" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="-57" width="217" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="-30" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="-3" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="23" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="50" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="77" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="103" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="130" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="-267" y="157" width="217" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="-163" width="123" height="19" fill="#2446A8"/>
+<rect x="43" y="-105" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="-78" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="-51" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="-25" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="2" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="29" width="138" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="55" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="82" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="109" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="135" width="223" height="6.9" fill="#8C9BBD"/>
+<rect x="43" y="162" width="223" height="6.9" fill="#8C9BBD"/>
+<circle cx="-130" cy="90" r="64" fill="none" stroke="#B9773F" stroke-opacity=".5" stroke-width="8" stroke-dasharray="322 22"/>
+<path d="M -7 -215 h 17 V 288 l -9 -17 l -9 17 Z" fill="#F5C24B"/>
+</g>
+<g transform="translate(590 560) rotate(35)">
+<circle cx="10" cy="17" r="161" fill="#1A3585"/>
+<circle r="161" fill="#B9C8E6"/>
+<circle r="125" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4.2"/>
+<rect x="83" y="-18" width="64" height="35" rx="16" fill="#fff"/>
+<circle cx="10" cy="7" r="109" fill="#93A6CF"/>
+<circle r="104" fill="#fff"/>
+<circle r="87" fill="#5A3018"/>
+<g class="swirl">
+<path d="M -52 10 A 53 53 0 0 1 44 -29 M 33 6 A 34 34 0 0 1 -25 21" fill="none" stroke="#B9773F" stroke-width="10" stroke-linecap="round"/>
+</g>
+</g>
+</svg>
